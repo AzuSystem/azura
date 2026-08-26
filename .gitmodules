@@ -1,0 +1,21 @@
+[submodule "azura-dock"]
+	path = azura-dock
+	url = https://github.com/AzuSystem/azura-dock
+[submodule "azura-desktop"]
+	path = azura-desktop
+	url = https://github.com/AzuSystem/azura-desktop
+[submodule "azudm"]
+	path = azudm
+	url = https://github.com/AzuSystem/azudm
+[submodule "dotfiles"]
+	path = dotfiles
+	url = https://github.com/AzuSystem/dotfiles
+[submodule "azura-settings"]
+	path = azura-settings
+	url = https://github.com/AzuSystem/azura-settings
+[submodule "launch-script"]
+	path = launch-script
+	url = https://github.com/AzuSystem/launch-script
+[submodule "azura-settings-daemon"]
+	path = azura-settings-daemon
+	url = https://github.com/AzuSystem/azura-settings-daemon
