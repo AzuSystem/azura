@@ -10,7 +10,7 @@ Azura is _the_ desktop environment built for AzuOS.
 
 ## 💻 Build instructions
 ```sh
-git --recursive-submodules clone https://github.com/AzuSystem/azura
+git clone --recurse-submodules https://github.com/AzuSystem/azura
 # that's just about it.. temporarily
 ```
 
